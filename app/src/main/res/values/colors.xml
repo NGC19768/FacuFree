@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="azul_institucional">#1E3A8A</color>
+    <color name="verde_esmeralda">#10B981</color>
+    <color name="fondo_hielo">#F8FAFC</color>
+    <color name="texto_pizarra">#0F172A</color>
+    <color name="ambar_calido">#F59E0B</color>
+    <color name="blanco">#FFFFFF</color>
+    <color name="gris_tarjeta">#E2E8F0</color>
+    <color name="gris_texto_sec">#64748B</color>
+</resources>

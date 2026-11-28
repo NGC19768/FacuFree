@@ -1,0 +1,16 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Tema base de la aplicación free(List) -->
+    <style name="Base.Theme.FreeList" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/azul_institucional</item>
+        <item name="colorSecondary">@color/verde_esmeralda</item>
+        <item name="android:windowBackground">@color/fondo_hielo</item>
+        <item name="android:statusBarColor">@color/azul_institucional</item>
+    </style>
+
+    <style name="Theme.FreeList" parent="Base.Theme.FreeList" />
+
+    <!-- Estilo para el indicador activo del menú inferior en Verde Esmeralda -->
+    <style name="IndicadorMenuVerde" parent="Widget.Material3.BottomNavigationView.ActiveIndicator">
+        <item name="android:color">@color/verde_esmeralda</item>
+    </style>
+</resources>

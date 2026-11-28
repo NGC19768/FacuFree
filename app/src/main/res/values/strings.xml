@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">free(List)</string>
+
+    <string-array name="puntos_facultad">
+        <item>Punto de encuentro: Biblioteca Central</item>
+        <item>Punto de encuentro: Cafetería Principal</item>
+        <item>Punto de encuentro: Edificio B</item>
+        <item>Punto de encuentro: Explanada FCI</item>
+    </string-array>
+</resources>

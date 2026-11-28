@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/azul_institucional"
+    android:fitsSystemWindows="true"
+    android:orientation="vertical">
+
+    <androidx.appcompat.widget.Toolbar
+        android:id="@+id/toolbarChat"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/azul_institucional"
+        app:navigationIcon="@android:drawable/ic_menu_revert"
+        app:title="Calculadora - Jesús H."
+        app:titleTextColor="@color/blanco" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@color/fondo_hielo"
+        android:orientation="vertical">
+
+        <Button
+            android:id="@+id/btnEntregado"
+            android:layout_width="match_parent"
+            android:layout_height="44dp"
+            android:layout_margin="10dp"
+            android:backgroundTint="@color/verde_esmeralda"
+            android:text="Marcar como entregado"
+            android:textColor="@color/blanco"
+            android:textStyle="bold" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:padding="12dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:background="@color/gris_tarjeta"
+                android:padding="10dp"
+                android:text="Hola, ¿te interesa la calculadora?"
+                android:textColor="@color/texto_pizarra" />
+
+            <TextView
+                android:id="@+id/tvMensajeEnviado"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="end"
+                android:layout_marginTop="10dp"
+                android:background="@color/azul_institucional"
+                android:padding="10dp"
+                android:text="¿Sigue disponible?"
+                android:textColor="@color/blanco" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:paddingHorizontal="10dp">
+
+            <Button
+                android:id="@+id/btnRapido1"
+                style="@style/Widget.Material3.Button.OutlinedButton"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="4dp"
+                android:layout_weight="1"
+                android:text="¿Sigue disponible?"
+                android:textSize="11sp" />
+
+            <Button
+                android:id="@+id/btnRapido2"
+                style="@style/Widget.Material3.Button.OutlinedButton"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="4dp"
+                android:layout_weight="1"
+                android:text="¿Dónde entregas?"
+                android:textSize="11sp" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@color/blanco"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:padding="8dp">
+
+            <EditText
+                android:id="@+id/etMensaje"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:hint="Mensaje..."
+                android:padding="10dp" />
+
+            <ImageButton
+                android:id="@+id/btnEnviar"
+                android:layout_width="44dp"
+                android:layout_height="44dp"
+                android:backgroundTint="@color/azul_institucional"
+                android:src="@android:drawable/ic_menu_send"
+                app:tint="@color/blanco" />
+        </LinearLayout>
+
+    </LinearLayout>
+</LinearLayout>
