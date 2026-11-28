@@ -1,5 +1,5 @@
 <resources>
-    <string name="app_name">free(List)</string>
+    <string name="app_name">FacuFree</string>
 
     <string-array name="puntos_facultad">
         <item>Punto de encuentro: Biblioteca Central</item>

@@ -25,7 +25,7 @@ class PerfilFragment : Fragment(R.layout.fragment_perfil) {
             if (fromUser) {
                 Toast.makeText(
                     requireContext(),
-                    "¡Gracias por calificar free(List) con ${rating.toInt()} estrellas!",
+                    "¡Gracias por calificar FacuFree con ${rating.toInt()} estrellas!",
                     Toast.LENGTH_SHORT
                 ).show()
             }
@@ -36,14 +36,14 @@ class PerfilFragment : Fragment(R.layout.fragment_perfil) {
             val textoCalificacion = if (estrellas > 0) "Calificación de la app: $estrellas/5 estrellas\n\n" else ""
 
             val intent = Intent(Intent.ACTION_SENDTO).apply {
-                data = Uri.parse("mailto:soporte@freelist.edu.mx")
-                putExtra(Intent.EXTRA_SUBJECT, "Soporte / Consulta - App free(List)")
+                data = Uri.parse("mailto:soporte@facufree.uv.mx")
+                putExtra(Intent.EXTRA_SUBJECT, "Soporte / Reporte - App FacuFree UV")
                 putExtra(Intent.EXTRA_TEXT, "${textoCalificacion}Escribe aquí tu consulta o reporte:")
             }
             try {
                 startActivity(intent)
             } catch (e: Exception) {
-                Toast.makeText(requireContext(), "Correo: soporte@freelist.edu.mx", Toast.LENGTH_LONG).show()
+                Toast.makeText(requireContext(), "Correo: soporte@facufree.uv.mx", Toast.LENGTH_LONG).show()
             }
         }
 
@@ -65,13 +65,13 @@ class PerfilFragment : Fragment(R.layout.fragment_perfil) {
         }
 
         AlertDialog.Builder(requireContext())
-            .setTitle("Buzón free(List)")
+            .setTitle("Buzón FacuFree")
             .setMessage("Cuéntanos qué podemos mejorar o si hubo algún problema en un punto de entrega.")
             .setView(contenedor)
             .setPositiveButton("Enviar") { _, _ ->
                 val texto = input.text.toString().trim()
                 if (texto.isNotEmpty()) {
-                    Toast.makeText(requireContext(), "¡Gracias! Tu mensaje fue enviado a free(List)", Toast.LENGTH_SHORT).show()
+                    Toast.makeText(requireContext(), "¡Gracias! Tu mensaje fue enviado a FacuFree", Toast.LENGTH_SHORT).show()
                 } else {
                     Toast.makeText(requireContext(), "El mensaje está vacío", Toast.LENGTH_SHORT).show()
                 }

@@ -28,7 +28,7 @@ class PublicarFragment : Fragment(R.layout.fragment_publicar) {
         }
 
         btnPublicar.setOnClickListener {
-            Toast.makeText(requireContext(), "Artículo publicado en free(List)", Toast.LENGTH_SHORT).show()
+            Toast.makeText(requireContext(), "Artículo publicado en FacuFree", Toast.LENGTH_SHORT).show()
         }
     }
 }

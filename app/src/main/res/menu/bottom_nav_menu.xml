@@ -3,7 +3,7 @@
     <item
         android:id="@+id/nav_inicio"
         android:icon="@android:drawable/ic_menu_compass"
-        android:title="Inicio" />
+        android:title="Explorar" />
     <item
         android:id="@+id/nav_publicar"
         android:icon="@android:drawable/ic_input_add"

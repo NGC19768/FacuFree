@@ -10,48 +10,46 @@
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:background="@color/azul_institucional"
-        android:gravity="center_vertical"
-        android:orientation="horizontal"
+        android:orientation="vertical"
         android:padding="16dp">
 
         <TextView
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="free(List)"
+            android:text="FacuFree"
             android:textColor="@color/blanco"
-            android:textSize="20sp"
+            android:textSize="22sp"
             android:textStyle="bold" />
 
         <EditText
             android:id="@+id/etBuscar"
-            android:layout_width="0dp"
-            android:layout_height="36dp"
-            android:layout_marginStart="14dp"
-            android:layout_weight="1"
+            android:layout_width="match_parent"
+            android:layout_height="44dp"
+            android:layout_marginTop="12dp"
             android:background="@drawable/bg_buscador"
             android:drawableStart="@android:drawable/ic_menu_search"
-            android:drawablePadding="6dp"
-            android:hint="Buscar en la facultad..."
-            android:paddingHorizontal="12dp"
+            android:drawablePadding="8dp"
+            android:hint="Buscar libros, batas, materiales..."
+            android:paddingHorizontal="14dp"
             android:textColor="@color/texto_pizarra"
-            android:textSize="13sp" />
+            android:textSize="14sp" />
     </LinearLayout>
 
     <HorizontalScrollView
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:background="@color/blanco"
-        android:paddingHorizontal="12dp"
-        android:paddingVertical="6dp"
+        android:paddingVertical="8dp"
         android:scrollbars="none">
 
         <com.google.android.material.chip.ChipGroup
             android:id="@+id/chipGroupFiltros"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
+            android:paddingHorizontal="16dp"
             app:singleSelection="true">
 
             <com.google.android.material.chip.Chip
+                android:id="@+id/chipTodo"
                 style="@style/Widget.Material3.Chip.Filter"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
@@ -59,29 +57,41 @@
                 android:text="Todo" />
 
             <com.google.android.material.chip.Chip
+                android:id="@+id/chipDonaciones"
                 style="@style/Widget.Material3.Chip.Filter"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:text="Donar" />
+                android:text="Donaciones" />
 
             <com.google.android.material.chip.Chip
+                android:id="@+id/chipVentas"
                 style="@style/Widget.Material3.Chip.Filter"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:text="Ventas" />
 
             <com.google.android.material.chip.Chip
+                android:id="@+id/chipLibros"
                 style="@style/Widget.Material3.Chip.Filter"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:text="Libros" />
+
+            <com.google.android.material.chip.Chip
+                android:id="@+id/chipElectronica"
+                style="@style/Widget.Material3.Chip.Filter"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Electrónica" />
         </com.google.android.material.chip.ChipGroup>
     </HorizontalScrollView>
 
     <androidx.recyclerview.widget.RecyclerView
         android:id="@+id/rvProductos"
         android:layout_width="match_parent"
-        android:layout_height="match_parent"
-        android:padding="8dp" />
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:clipToPadding="false"
+        android:padding="12dp" />
 
 </LinearLayout>
