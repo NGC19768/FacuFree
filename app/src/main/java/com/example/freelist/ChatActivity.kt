@@ -18,6 +18,13 @@ class ChatActivity : AppCompatActivity() {
         val toolbar = findViewById<Toolbar>(R.id.toolbarChat)
         toolbar.setNavigationOnClickListener { finish() }
 
+        val tituloProducto = intent.getStringExtra("tituloProducto")
+        toolbar.title = if (!tituloProducto.isNullOrEmpty()) {
+            "$tituloProducto - Vendedor UV"
+        } else {
+            "Mensajes - FacuFree"
+        }
+
         val etMensaje = findViewById<EditText>(R.id.etMensaje)
         val tvEnviado = findViewById<TextView>(R.id.tvMensajeEnviado)
         val btnEnviar = findViewById<ImageButton>(R.id.btnEnviar)
